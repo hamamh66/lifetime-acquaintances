@@ -12,6 +12,8 @@ The embedded values for each sex are triples of deceased fraction, lower percent
 
 ## Sources
 
-- [POLYMOD social contact data](https://doi.org/10.5281/zenodo.1043437), Mossong et al. (2008), doi:10.1371/journal.pmed.0050074
+- [POLYMOD study](https://doi.org/10.1371/journal.pmed.0050074), Mossong et al. (2008)
 - [United Nations World Population Prospects 2022](https://population.un.org/wpp/), single-year mortality rates
 - [Source repository](https://github.com/hamamh66/lifetime-acquaintances)
+
+[Open the live explorer](https://hamamh66.github.io/lifetime-acquaintances/index.html)
