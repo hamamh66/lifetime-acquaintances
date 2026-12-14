@@ -8,7 +8,7 @@ Open index.html in a modern browser. No installation, login or internet connecti
 
 These estimates describe a model population, not the actual people in a reader's life. First encounters are approximated by first-time contacts in eight European countries. Each contact is assumed equally likely to become an acquaintance. The 2006 period mortality schedule is held fixed. Observers' recorded sex selects the survey encounter curve. The ages and recorded sexes of contacts determine their modeled survival. Contacts without recorded sex use the joint schedule. Each year is read from a quarterly model. Intervals are pointwise percentiles of 1,000 within-group participant resamples, holding mortality fixed. Counts are normalized per 1,000, not estimates of network size.
 
-The embedded values for each sex are triples of deceased fraction, lower percentile and upper percentile, ordered from age 1. The crossing is interpolated on the quarterly grid. The study notebook exports reader.json and the standalone application from those calculations. Version 1.0 contains only aggregate output.
+The embedded values for each sex are triples of deceased fraction, lower percentile and upper percentile, ordered from age 1. The crossing is interpolated on the quarterly grid. The study notebook exports reader.json and the standalone application from those calculations. Version 1.1 contains only aggregate output.
 
 ## Sources
 
@@ -17,3 +17,7 @@ The embedded values for each sex are triples of deceased fraction, lower percent
 - [Source repository](https://github.com/hamamh66/lifetime-acquaintances)
 
 [Open the live explorer](https://hamamh66.github.io/lifetime-acquaintances/index.html)
+
+## Feedback
+
+Choose a topic, write a message and select **Open email draft**. Check the draft and send it to Prof. Habib Hamam at Habib.Hamam@umoncton.ca from your own email account. Use **Copy message** if no email client is configured. The app does not transmit feedback automatically and never attaches the age or sex selections.
